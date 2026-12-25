@@ -1,29 +1,27 @@
 diff --git a/README.md b/README.md
-index f6f2e8b..274a811 100644
+index f6f2e8b..2386a13 100644
 --- a/README.md
 +++ b/README.md
-@@ -2,403 +2,56 @@
- 
+@@ -1,449 +1,173 @@
+-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:4C1D95,100:22D3EE&height=210&section=header&text=RISHABH%20LABS&fontSize=66&fontColor=F8FAFC&fontAlignY=33&desc=AI%20%E2%80%A2%20ML%20%E2%80%A2%20ROBOTICS%20%E2%80%A2%20SYSTEMS%20%E2%80%A2%20RESEARCH&descAlignY=53&descSize=16&animation=fadeIn" width="100%" />
+-
  <div align="center">
  
 -<a href="https://www.linkedin.com/in/rishabh-rana37">
 -<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&multiline=false&repeat=true&width=900&height=45&lines=lab+status%3A+ONLINE+%E2%80%94+8+experiments+on+the+bench;principal+investigator%3A+Rishabh+Rana%2C+CSE+%40+MUJ;residency%3A+Robotics+Engineer+intern+%40+VimaanX+(ROS);a+model+that+never+leaves+the+notebook+didn't+happen;Build.+Break.+Understand.+Repeat." alt="lab status" />
 -</a>
-+### Rishabh Rana
++<img src="assets/orbit-deck.svg" alt="Rishabh Rana — orbit deck banner" width="100%" />
  
--<br>
-+**CSE undergrad @ Manipal University Jaipur · Robotics Engineer Intern @ VimaanX**
+ <br>
  
- <a href="mailto:rishabhrana3726@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-rishabhrana3726%40gmail.com-22D3EE?style=for-the-badge&logo=gmail&logoColor=0D1117&labelColor=0D1117&color=22D3EE"></a>
+-<a href="mailto:rishabhrana3726@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-rishabhrana3726%40gmail.com-22D3EE?style=for-the-badge&logo=gmail&logoColor=0D1117&labelColor=0D1117&color=22D3EE"></a>
 -<a href="https://www.linkedin.com/in/rishabh-rana37"><img alt="LinkedIn" src="https://img.shields.io/badge/UPLINK-rishabh--rana37-7C3AED?style=for-the-badge&logo=linkedin&logoColor=F8FAFC&labelColor=0D1117"></a>
 -<a href="https://github.com/RishabhRana37?tab=repositories"><img alt="Experiments" src="https://img.shields.io/badge/EXPERIMENTS-8%20on%20the%20bench-A78BFA?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0D1117"></a>
 -<img alt="Residency" src="https://img.shields.io/badge/RESIDENCY-VimaanX%20%C2%B7%20ROS-64748B?style=for-the-badge&logo=ros&logoColor=F8FAFC&labelColor=0D1117">
 -<img alt="Base" src="https://img.shields.io/badge/BENCH-Jaipur%2C%20IN-64748B?style=for-the-badge&labelColor=0D1117">
-+<a href="https://www.linkedin.com/in/rishabh-rana37"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-rishabh--rana37-7C3AED?style=for-the-badge&logo=linkedin&logoColor=F8FAFC&labelColor=0D1117"></a>
-+<img alt="Base" src="https://img.shields.io/badge/BASE-Jaipur%2C%20IN-64748B?style=for-the-badge&labelColor=0D1117">
- 
- </div>
- 
+-
+-</div>
+-
 -```
 -╔══════════════════════════════════════════════════════════════════════════════╗
 -║  RISHABH LABS · INSTRUMENT PANEL                              ▊ ONLINE       ║
@@ -37,12 +35,11 @@ index f6f2e8b..274a811 100644
 -```
 -
 -I turn interesting problems into working prototypes — especially the ones sitting between **software, intelligence, and the real world.** A cyclone with no cell tower. An analyst who won't trust a black box. An on-call engineer at 3am under 2,000 alerts.
-+I build machine-learning and full-stack products for problems that sit between software and the physical world: cyclone warnings when towers are down, fraud rings that need an explanation, and robots that have to follow a line on real motors. I take each one from idea to a working prototype, and I try to break it before anyone else does.
- 
- <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" width="100%" alt="contribution snake" />
- 
- ---
- 
+-
+-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" width="100%" alt="contribution snake" />
+-
+----
+-
 -## `01 ·` EXPERIMENT LEDGER
 -
 -| ID | Experiment | Wing | Phase | Readout |
@@ -65,24 +62,23 @@ index f6f2e8b..274a811 100644
 -<a href="#-aiml-wing"><img src="https://img.shields.io/badge/🧠_AI%20%2F%20ML%20WING-open-22D3EE?style=for-the-badge&labelColor=0D1117" /></a>
 -<a href="#-robotics-wing"><img src="https://img.shields.io/badge/🤖_ROBOTICS%20WING-open-A78BFA?style=for-the-badge&labelColor=0D1117" /></a>
 -<a href="#-systems-wing"><img src="https://img.shields.io/badge/⚙️_SYSTEMS%20WING-open-7C3AED?style=for-the-badge&labelColor=0D1117" /></a>
-+## `01 ·` CURRENT FOCUS
- 
+-
 -<sub>▸ three wings, one bench. expand any of them.</sub>
--
--</div>
--
++<a href="mailto:rishabhrana3726@gmail.com"><img alt="Email" src="https://img.shields.io/badge/EMAIL-rishabhrana3726%40gmail.com-22D3EE?style=for-the-badge&logo=gmail&logoColor=05070D&labelColor=05070D"></a>
++<a href="https://www.linkedin.com/in/rishabh-rana37"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-rishabh--rana37-7C3AED?style=for-the-badge&logo=linkedin&logoColor=F8FAFC&labelColor=05070D"></a>
++<a href="https://github.com/RishabhRana37?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/REPOS-browse-A78BFA?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=05070D"></a>
+ 
+ </div>
+ 
 -<details open>
 -<summary><b>🧠 AI / ML WING</b> &nbsp;<code>bench 01</code> — models that have to survive a real input</summary>
 -
--<br>
--
+ <br>
+ 
 -<div align="center">
 -<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,anaconda&perline=6" />
 -</div>
-+- **Robotics:** ROS and autonomous systems during my residency at VimaanX.
-+- **Applied ML:** time-series and financial modelling (Stock Domino, in progress) and disaster-response prediction ([Chakravyooh](https://github.com/RealArnav007/CHAKRAVYOOH), in progress).
-+- **Systems:** offline-first full-stack apps, from FastAPI backends to React PWAs.
- 
+-
 -```text
 -CAPABILITY                    DEPTH                      SHIPPED IN
 -  Gradient boosting           ██████████████████░░  90%  Offside · StormLens
@@ -92,37 +88,25 @@ index f6f2e8b..274a811 100644
 -  Anomaly / graph analytics   ███████████████░░░░░  75%  Money-Trail-Engine
 -  Explainability (SHAP)       ████████████████░░░░  80%  Offside · AURA
 -```
-+---
- 
+-
 -| Instrument | Use |
 -|---|---|
 -| `CatBoost` `LightGBM` `XGBoost` | tabular ensembles, out-of-fold validated |
 -| `PyTorch` `TensorFlow` | FusionNet multi-modal architectures |
 -| `ERA5` `IBTrACS` | reanalysis + best-track cyclone data |
 -| `SHAP` `NetworkX` | attribution and relationship structure |
-+## `02 ·` FEATURED PROJECTS
- 
+-
 -</details>
-+| Project | What it does | Built with |
-+|---|---|---|
-+| [roadguard-ai](https://github.com/RishabhRana37/roadguard-ai) | Offline-first road-safety PWA with hazard analytics, driving rules for 120+ countries, and emergency SOS. | TypeScript · React · FastAPI |
-+| [Pukar](https://github.com/RishabhRana37/Pukar) | Offline emergency mesh: SOS packets hop phone-to-phone over Wi-Fi Aware and BLE until a gateway forwards them to a command center. | Python · FastAPI · Ed25519 |
-+| [Money-Trail-Engine](https://github.com/RishabhRana37/Money-Trail-Engine) | AML engine that pairs a Random Forest with NetworkX graph analytics to surface laundering rings and explain each flag. | scikit-learn · NetworkX · React |
-+| [CardioLens](https://github.com/RishabhRana37/CardioLens) | Predicts coronary artery disease from routine clinical data, shown on a clickable 3D heart with per-vessel SHAP explanations. | TypeScript · SHAP |
-+| [offside-football-prediction](https://github.com/RishabhRana37/offside-football-prediction) | CatBoost and LightGBM ensemble for per-match goal probability (OOF AP 0.45), built for the IEEE CS MUJ datathon. | Python · CatBoost · LightGBM · Streamlit |
-+| [ZenVerse-synergy-2026](https://github.com/RishabhRana37/ZenVerse-synergy-2026) | StormLens alert-correlation engine for Synergy 2026 (HPE problem statement #10): groups related alerts and ranks likely root causes. | FastAPI · React · LLM |
- 
+-
 -<details>
 -<summary><b>🤖 ROBOTICS WING</b> &nbsp;<code>bench 02</code> — where theory and a real motor disagree</summary>
-+---
- 
+-
 -<br>
-+## `03 ·` STACK
- 
- <div align="center">
+-
+-<div align="center">
 -<img src="https://skillicons.dev/icons?i=arduino,cpp,c,raspberrypi,linux,blender&perline=6" />
 -</div>
- 
+-
 -```mermaid
 -graph LR
 -    S[16-array IR bar] -->|line position| E[ESP32]
@@ -147,15 +131,13 @@ index f6f2e8b..274a811 100644
 -
 -<details>
 -<summary><b>⚙️ SYSTEMS WING</b> &nbsp;<code>bench 03</code> — the part that has to still be up at 3am</summary>
-+<img src="https://skillicons.dev/icons?i=python,c,cpp,ts,js,kotlin,fastapi,nodejs,react,vite,tailwind,pytorch,tensorflow,sklearn,docker,postgres,supabase,mongodb,vercel,git,linux,arduino&perline=12" alt="stack" />
- 
+-
 -<br>
-+<sub>ROS (VimaanX residency) · ESP32 firmware · PID control · PostGIS · SHAP · NetworkX</sub>
- 
+-
 -<div align="center">
 -<img src="https://skillicons.dev/icons?i=fastapi,nodejs,react,vite,tailwind,ts,docker,postgres,supabase,mongodb,vercel,git&perline=12" />
- </div>
- 
+-</div>
+-
 -```text
 -LAYER        STACK                                          STATE
 -  backend    FastAPI · Node.js · async SQLAlchemy           ● active
@@ -271,7 +253,8 @@ index f6f2e8b..274a811 100644
 -<sub>Reproducible via `backend/eval/harness.py` — numbers, not vibes.</sub>
 -
 -`FastAPI` `Embeddings` `React` `LLM`
--
++> **Mission statement** — I turn hard problems at the seam between software, intelligence and the physical world into working prototypes. A cyclone warning with no cell tower. A fraud flag an analyst can actually argue with. A line-follower that has to survive a real motor.
+ 
 -🔗 [ZenVerse-synergy-2026](https://github.com/RishabhRana37/ZenVerse-synergy-2026)
 -
 -</details>
@@ -339,54 +322,107 @@ index f6f2e8b..274a811 100644
 -`FastAPI` `scikit-learn` `NetworkX` `React`
 -
 -🔗 [Money-Trail-Engine](https://github.com/RishabhRana37/Money-Trail-Engine)
--
++---
+ 
 -</details>
--
++### `// MISSION CONTROL`
+ 
 -<details>
 -<summary><b><code>EXP-02</code> &nbsp;⚽ OFFSIDE</b> — per-match goal probability, OOF AP 0.45</summary>
--
++| | |
++|:--|:--|
++| **Operator** | Rishabh Rana |
++| **Current orbit** | Robotics Engineer Intern @ **VimaanX** — ROS and autonomous systems |
++| **Home base** | CSE @ **Manipal University Jaipur** · Jaipur, Rajasthan 🇮🇳 |
++| **Mode** | `build → break → understand → repeat` |
+ 
 -<br>
--
++---
+ 
 -CatBoost/LightGBM ensemble predicting per-match goal-scoring probability, validated out-of-fold (**AP 0.45**) with SHAP for feature attribution. Built for the IEEE CS MUJ datathon and shipped as a Streamlit app.
--
++### `// ACTIVE MISSIONS`
+ 
 -`CatBoost` `LightGBM` `SHAP` `Streamlit`
--
++Two systems are in flight right now. Everything else below is already on the bench.
+ 
 -🔗 [offside-football-prediction](https://github.com/RishabhRana37/offside-football-prediction)
--
++- 🌪️ **Chakravyooh** — disaster AI: detect → predict → warn → survive. *(in progress)* — [CHAKRAVYOOH](https://github.com/RealArnav007/CHAKRAVYOOH)
++- 🧠 **Stock Domino** — shock-wave propagation across financial markets, treating tickers as a network. *(in progress)*
+ 
 -</details>
--
++---
+ 
 -<details>
 -<summary><b><code>EXP-01</code> &nbsp;🤖 ROBOTICS BENCH</b> — line-following, PID tuning, autonomous behaviour</summary>
--
++### `// LAUNCHED PROJECTS`
+ 
 -<br>
--
++<table>
++<tr>
++<td width="50%" valign="top">
+ 
 -> **Finding** — theory and a real motor disagree, and the motor is right.
--
++#### 🛣️ roadguard-ai
++**Domain:** road safety · offline-first
++Hazard analytics, driving rules for 120+ countries, fine calculators and emergency SOS — all working with no connection.
+ 
 -Line-following robots, sensor arrays, motor control, PID tuning, ESP32 systems and autonomous behaviour — including a from-scratch PID line-follower on ESP32 + TB6612FNG with a 16-array IR sensor bar and a custom 3D-printed chassis. Control loop written and tuned by hand.
--
++`TypeScript` `React` `FastAPI` `PWA`
++[→ repo](https://github.com/RishabhRana37/roadguard-ai)
+ 
 -Now extending into **ROS and autonomous systems** during the VimaanX residency.
--
++</td>
++<td width="50%" valign="top">
+ 
 -`ESP32` `C/C++` `Embedded Systems` `ROS`
--
++#### 🚨 Pukar
++**Domain:** emergency mesh · zero-trust
++Offline SOS packets hop phone-to-phone over Wi-Fi Aware and BLE until a gateway forwards them to an AI-triaged command center.
+ 
 -</details>
--
++`Python` `FastAPI` `Ed25519` `PostgreSQL`
++[→ repo](https://github.com/RishabhRana37/Pukar)
+ 
 -<details>
 -<summary><b><code>EXP-00</code> &nbsp;🛣️ ROADGUARD AI</b> — offline-first road-safety PWA</summary>
--
++</td>
++</tr>
++<tr>
++<td width="50%" valign="top">
+ 
 -<br>
--
++#### 💸 Money-Trail-Engine
++**Domain:** FinCrime · explainable ML
++A Random Forest fused with NetworkX graph analytics surfaces laundering rings — and explains every flag.
+ 
 -Hazard analytics, driving rules for 120+ countries, India/USA fine calculators and emergency SOS — all working with no connection. Built for the National Road Safety Hackathon @ IIT Madras.
--
++`scikit-learn` `NetworkX` `FastAPI` `React`
++[→ repo](https://github.com/RishabhRana37/Money-Trail-Engine)
+ 
 -`FastAPI` `React` `TypeScript` `PWA`
--
++</td>
++<td width="50%" valign="top">
+ 
 -🔗 [roadguard-ai](https://github.com/RishabhRana37/roadguard-ai)
--
++#### 🫀 CardioLens
++**Domain:** clinical ML · explainable AI
++Predicts coronary artery disease from routine clinical data, shown on a clickable 3D heart with per-vessel SHAP explanations and a What-If digital twin.
+ 
 -</details>
--
++`TypeScript` `SHAP`
++[→ repo](https://github.com/RishabhRana37/CardioLens)
+ 
 -<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:7C3AED,100:0D1117&height=4&section=header" width="100%" />
--
++</td>
++</tr>
++<tr>
++<td width="50%" valign="top">
+ 
 -## `05 ·` FIELD PROTOCOL
--
++#### ⚽ offside-football-prediction
++**Domain:** sports ML · validated out-of-fold
++CatBoost and LightGBM ensemble for per-match goal probability — **OOF AP 0.45**, built for the IEEE CS MUJ datathon.
+ 
 -<table>
 -<tr>
 -<td valign="top" width="42%">
@@ -406,37 +442,91 @@ index f6f2e8b..274a811 100644
 -         │
 -        DEMO
 -```
--
--</td>
++`Python` `CatBoost` `LightGBM` `Streamlit`
++[→ repo](https://github.com/RishabhRana37/offside-football-prediction)
+ 
+ </td>
 -<td valign="top">
--
++<td width="50%" valign="top">
+ 
 -**Why hackathons.** They force an idea to become a **working system under constraints** — a deadline is the only reliable cure for a beautiful architecture that never runs.
--
++#### ⚡ StormLens · ZenVerse
++**Domain:** AIOps · alert correlation
++Groups related alerts in real time, ranks likely root causes, and summarizes each incident with a recommended first action. Built for Synergy 2026 (HPE problem statement #10).
+ 
 -```text
 -IEEE CS MUJ Datathon              Offside
 -National Road Safety @ IIT Madras RoadGuard AI
 -Synergy 2026 · HPE PS#10          StormLens
 -Bharat Academix CodeQuest 2026    GoldenHour
 -```
--
--</td>
--</tr>
--</table>
--
++`FastAPI` `React` `LLM`
++[→ repo](https://github.com/RishabhRana37/ZenVerse-synergy-2026)
+ 
+ </td>
+ </tr>
+ </table>
+ 
 -<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:7C3AED,100:22D3EE&height=4&section=header" width="100%" />
 +---
  
 -## `06 ·` TELEMETRY
-+## `04 ·` TELEMETRY
++### `// SYSTEMS MANIFEST`
  
  <div align="center">
  
-@@ -417,19 +70,7 @@ Bharat Academix CodeQuest 2026    GoldenHour
+-<img height="165" alt="stats" src="https://github-readme-stats.vercel.app/api?username=RishabhRana37&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=CBD5E1&border_radius=14" />
+-<img height="165" alt="languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishabhRana37&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=CBD5E1&border_radius=14" />
+-
+-<img alt="streak" src="https://streak-stats.demolab.com?user=RishabhRana37&hide_border=true&border_radius=14&background=0D1117&stroke=1E293B&ring=22D3EE&fire=A78BFA&currStreakNum=F8FAFC&sideNums=CBD5E1&currStreakLabel=22D3EE&sideLabels=64748B&dates=64748B" />
+-
+-<img alt="activity" src="https://github-readme-activity-graph.vercel.app/graph?username=RishabhRana37&hide_border=true&radius=14&bg_color=0D1117&color=F8FAFC&line=22D3EE&point=A78BFA&area=true&area_color=7C3AED" />
+-
+-<br>
+-
+-<img src="https://skillicons.dev/icons?i=python,c,cpp,ts,js,kotlin,fastapi,nodejs,react,vite,tailwind,pytorch,tensorflow,sklearn,docker,postgres,supabase,mongodb,vercel,git,linux,arduino&perline=11" alt="stack" />
++**Languages**
++![Python](https://img.shields.io/badge/Python-0B0F1F?style=flat-square&logo=python&logoColor=FACC15)
++![TypeScript](https://img.shields.io/badge/TypeScript-0B0F1F?style=flat-square&logo=typescript&logoColor=3178C6)
++![JavaScript](https://img.shields.io/badge/JavaScript-0B0F1F?style=flat-square&logo=javascript&logoColor=F7DF1E)
++![C++](https://img.shields.io/badge/C%2B%2B-0B0F1F?style=flat-square&logo=cplusplus&logoColor=00599C)
++![C](https://img.shields.io/badge/C-0B0F1F?style=flat-square&logo=c&logoColor=A8B9CC)
++![Kotlin](https://img.shields.io/badge/Kotlin-0B0F1F?style=flat-square&logo=kotlin&logoColor=7F52FF)
++
++**Machine learning**
++![PyTorch](https://img.shields.io/badge/PyTorch-0B0F1F?style=flat-square&logo=pytorch&logoColor=EE4C2C)
++![TensorFlow](https://img.shields.io/badge/TensorFlow-0B0F1F?style=flat-square&logo=tensorflow&logoColor=FF6F00)
++![scikit-learn](https://img.shields.io/badge/scikit--learn-0B0F1F?style=flat-square&logo=scikitlearn&logoColor=F7931E)
++
++**Web & backend**
++![FastAPI](https://img.shields.io/badge/FastAPI-0B0F1F?style=flat-square&logo=fastapi&logoColor=009688)
++![React](https://img.shields.io/badge/React-0B0F1F?style=flat-square&logo=react&logoColor=61DAFB)
++![Node.js](https://img.shields.io/badge/Node.js-0B0F1F?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
++![Tailwind](https://img.shields.io/badge/Tailwind-0B0F1F?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
++
++**Data**
++![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B0F1F?style=flat-square&logo=postgresql&logoColor=4169E1)
++![MongoDB](https://img.shields.io/badge/MongoDB-0B0F1F?style=flat-square&logo=mongodb&logoColor=47A248)
++![Supabase](https://img.shields.io/badge/Supabase-0B0F1F?style=flat-square&logo=supabase&logoColor=3ECF8E)
++
++**Robotics & hardware**
++![ROS](https://img.shields.io/badge/ROS-0B0F1F?style=flat-square&logo=ros&logoColor=22314E)
++![ESP32](https://img.shields.io/badge/ESP32-0B0F1F?style=flat-square&logo=espressif&logoColor=E7352C)
++![Arduino](https://img.shields.io/badge/Arduino-0B0F1F?style=flat-square&logo=arduino&logoColor=00979D)
++
++**Ops**
++![Docker](https://img.shields.io/badge/Docker-0B0F1F?style=flat-square&logo=docker&logoColor=2496ED)
++![Git](https://img.shields.io/badge/Git-0B0F1F?style=flat-square&logo=git&logoColor=F05032)
++![Linux](https://img.shields.io/badge/Linux-0B0F1F?style=flat-square&logo=linux&logoColor=FCC624)
  
- <img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:7C3AED,100:0D1117&height=4&section=header" width="100%" />
+ </div>
+ 
+-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,50:7C3AED,100:0D1117&height=4&section=header" width="100%" />
++---
  
 -## `07 ·` NEXT MISSION
--
++### `// TELEMETRY`
+ 
 -```text
 -RESEARCH TRACKS                                              ALLOCATION
 -  Deep learning & computer vision    ████████████████░░░░       80%
@@ -444,11 +534,33 @@ index f6f2e8b..274a811 100644
 -  LLMs & AI agents                   █████████████░░░░░░░       65%
 -  Time-series & financial ML         ████████████░░░░░░░░       60%
 -  Docker / Kubernetes                ████████░░░░░░░░░░░░       40%
--
++<div align="center">
+ 
 -NEXT              [██████████████████░░]  90%
 -                  Build better systems. Research deeper. Ship more.
 -```
++<img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=RishabhRana37&show_icons=true&hide_border=true&include_all_commits=true&bg_color=05070D&title_color=22D3EE&icon_color=A78BFA&text_color=CBD5E1&border_radius=14" />
++<img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RishabhRana37&layout=compact&langs_count=8&hide_border=true&bg_color=05070D&title_color=22D3EE&text_color=CBD5E1&border_radius=14" />
+ 
+-> Don't just learn the technology. **Build something with it.**
+-> A model that never leaves the notebook did not happen.
++</div>
++
 +---
  
- > Don't just learn the technology. **Build something with it.**
- > A model that never leaves the notebook did not happen.
+ <div align="center">
+ 
+-<a href="mailto:rishabhrana3726@gmail.com"><img src="https://img.shields.io/badge/Email-rishabhrana3726@gmail.com-22D3EE?style=for-the-badge&logo=gmail&logoColor=0D1117&labelColor=0D1117"/></a>
+-<a href="https://www.linkedin.com/in/rishabh-rana37"><img src="https://img.shields.io/badge/LinkedIn-rishabh--rana37-7C3AED?style=for-the-badge&logo=linkedin&logoColor=F8FAFC&labelColor=0D1117"/></a>
+-<a href="https://github.com/RishabhRana37"><img src="https://img.shields.io/badge/GitHub-@RishabhRana37-A78BFA?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=0D1117"/></a>
++> *A model that never leaves the notebook did not happen.*
+ 
+-### `RISHABH LABS // ONLINE`
++**Open to ML · full-stack · robotics roles** &nbsp;·&nbsp; `RISHABH LABS // ONLINE`
+ 
+-<sub>Open to ML · full-stack · robotics roles &nbsp;·&nbsp; Jaipur, Rajasthan 🇮🇳</sub>
++<a href="mailto:rishabhrana3726@gmail.com">rishabhrana3726@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/rishabh-rana37">LinkedIn</a> &nbsp;·&nbsp; <a href="https://github.com/RishabhRana37">GitHub</a>
+ 
+ </div>
+-
+-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,45:4C1D95,100:0D1117&height=150&section=footer&text=Thanks%20for%20visiting%20the%20lab.&fontSize=22&fontColor=F2F1EC&fontAlignY=72&animation=twinkling" width="100%" />
