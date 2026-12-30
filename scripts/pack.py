@@ -11,7 +11,8 @@ LOOPS = dict(hero=(45, 76), chakravyuh=(60, 72), cardiolens=(45, 78), goldenhour
 
 def pack(job):
     name, root = job; ms, q = LOOPS[name]; ims = [Image.open(p).convert("RGB") for p in sorted((root/name).glob("[0-9][0-9][0-9].png"))]
-    ims[0].save(OUT/f"{name}.webp", save_all=True, append_images=ims[1:], duration=ms, loop=0, quality=q, method=4, minimize_size=False, kmax=400, kmin=399)
+    keys = dict(kmax=1, kmin=0) if name == "hero" else dict(kmax=400, kmin=399)   # the hero's changing light smears unless every frame is stored whole
+    ims[0].save(OUT/f"{name}.webp", save_all=True, append_images=ims[1:], duration=ms, loop=0, quality=q, method=4, minimize_size=False, **keys)
     still = root/"still"/"still.png" if name == "hero" else root/name/"000.png"
     if name == "pukar": still = root/name/"059.png"            # all three phones have the message
     Image.open(still).convert("RGB").save(OUT/f"{name}-still.webp", quality=88, method=6)
