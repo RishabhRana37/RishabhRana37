@@ -1,0 +1,7 @@
+bpy==5.3.1
+pillow
+numpy
+fonttools
+brotli
+scipy
+scikit-image
